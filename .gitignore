@@ -1,4 +1,11 @@
-﻿.idea/
+.idea/
 target/
 *.iml
 *.log
+
+# Private local phonebook data
+**/datas.txt
+**/data/contacts.json
+
+# Generated benchmark data
+week0607/data/stats-benchmark/
